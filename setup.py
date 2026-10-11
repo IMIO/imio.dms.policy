@@ -58,4 +58,9 @@ setup(name='imio.dms.policy',
           'products-plonehotfix20261110',
           'Products.ZNagios',
           'zc.z3monitor'
-      ])
+      ],
+      extras_require={
+          'test': [
+              'plone.app.testing',
+          ],
+      })
