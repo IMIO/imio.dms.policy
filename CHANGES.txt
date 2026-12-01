@@ -13,6 +13,8 @@ Changelog
   [chris-adam]
 - Dropped horse-with-no-namespace: checked out the PEP 420 and pkgutil branches of the namespace packages.
   [chris-adam]
+- Dropped support for Python 3.10.
+  [chris-adam]
 
 
 3.1.0 (2026-11-11)
